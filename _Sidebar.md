@@ -1,6 +1,6 @@
-##Wiki
+## Wiki
 * [Home](https://github.com/nabhan-au/ku-polls/wiki)
-*[Vision statement](https://github.com/nabhan-au/ku-polls/wiki/Vision-Statement)
+* [Vision statement](https://github.com/nabhan-au/ku-polls/wiki/Vision-Statement)
 
-##Getting start
-*[Requirement](https://github.com/nabhan-au/ku-polls/wiki/Requirements)
+## Getting start
+* [Requirement](https://github.com/nabhan-au/ku-polls/wiki/Requirements)
