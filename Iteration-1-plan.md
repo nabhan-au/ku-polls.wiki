@@ -3,9 +3,9 @@ A working web app the display poll questions, allow visitor to select a poll que
 
 ## Features
 
-1.
-2.
-3.
+1. Visitors can see question list
+2. Visitor can choose answers from list to anwser each question
+3. Visitors can see real-time result
 
 
 ## Acceptance Criteria
