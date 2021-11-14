@@ -1,5 +1,5 @@
 ## Goal
-A working web app the display poll questions, allow visitor to select a poll question and choose a response from list responses. Visitor can submit a choice, and a vote is recorded for that choice.
+Improve voting system to let user can vote only 1 vote in each question and add new authentication system to let only authenticated user can vote polls 
 
 ## Features
 
